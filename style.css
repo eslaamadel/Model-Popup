@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.container {
+  margin: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+
+  position: relative;
+}
+
+#overlay {
+  height: 100%;
+  position: absolute;
+  background: rgba(
+    0,
+    0,
+    0,
+    0.5
+  ); /* semi-transparent background  best for overlay*/
+  inset: 0; /*covvert the whole container  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+*/
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin: 0 -20px; /*put this with inset becuse you make margin  0 20 to contanier */
+  /* align-self: flex-end; if you want overlay from bottom*/
+}
+
+.model {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  height: 200px;
+  background: orange;
+  gap: 8px;
+  margin-bottom: 20px;
+  max-width: 600px;
+}
+
+button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  font-weight: bold;
+  border: none;
+  font-size: 1.2rem;
+}
